@@ -1,0 +1,445 @@
+{
+  "hero": {
+    "kicker": "BUCKED UP AMBASSADORS",
+    "headline": "Become a Bucked Up Ambassador.",
+    "subhead": "Apply in minutes, get an instant read on your fit, and start climbing the ladder — commission, free product, and a real community from day one.",
+    "ctaPrimary": "Apply Now",
+    "ctaSecondary": "See how it works",
+    "trustLine": "Built for athletes, gym creators, coaches, campus leaders, and high-energy lifestyle creators who actually live the brand.",
+    "stats": [
+      { "value": 10, "suffix": " min", "label": "To apply" },
+      { "value": 5, "suffix": "", "label": "Tiers to climb" },
+      { "value": 20, "suffix": "%", "label": "Top-tier commission" }
+    ]
+  },
+  "stickyCta": {
+    "label": "Ready when you are.",
+    "cta": "Apply Now"
+  },
+  "imageBreak": {
+    "caption": "Real ambassadors. Real results."
+  },
+  "howItWorks": {
+    "kicker": "HOW IT WORKS",
+    "title": "How it works",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Apply in minutes",
+        "meta": "5 to 10 min",
+        "body": "Tell us about your profiles, content style, audience, and goals."
+      },
+      {
+        "number": "02",
+        "title": "We read your fit",
+        "meta": "",
+        "body": "Brand alignment, content authenticity, audience relevance, consistency."
+      },
+      {
+        "number": "03",
+        "title": "Get an instant read and your track",
+        "meta": "",
+        "body": "We tell you where you land and why — no black box, no waiting around."
+      },
+      {
+        "number": "04",
+        "title": "Onboard onto the ladder",
+        "meta": "",
+        "body": "LEARN lessons, your first content prompts, your personal code."
+      }
+    ],
+    "microcopy": "Our instant fit check helps us move fast, but final decisions always include human review. You can ask for a manual review or reapply after strengthening your profile."
+  },
+  "whoWereLookingFor": {
+    "kicker": "WHO WE'RE LOOKING FOR",
+    "leadLine": "Fit and engagement matter more than follower count.",
+    "signals": [
+      "You train and create consistently",
+      "Your audience is real and engaged",
+      "You live in the fitness, energy, or lifestyle space",
+      "You communicate honestly",
+      "You are open to coaching",
+      "You post on a regular cadence"
+    ]
+  },
+  "creatorGallery": {
+    "kicker": "REAL AMBASSADORS",
+    "title": "See it in the wild",
+    "leadLine": "Real people, real content, real @handles. This is the energy we're looking for.",
+    "photos": [
+      {
+        "slot": "gallery-photo-1",
+        "handle": "jordancole.fit",
+        "size": "wide"
+      },
+      {
+        "slot": "gallery-photo-2",
+        "handle": "mayalifts",
+        "size": "square"
+      },
+      {
+        "slot": "gallery-photo-3",
+        "handle": "devonblakefitness",
+        "size": "square"
+      },
+      {
+        "slot": "gallery-photo-4",
+        "handle": "aaliyahgrant",
+        "size": "square"
+      },
+      {
+        "slot": "gallery-photo-5",
+        "handle": "tbrooksstrength",
+        "size": "square"
+      },
+      {
+        "slot": "gallery-photo-6",
+        "handle": "sierra.energy",
+        "size": "wide"
+      }
+    ]
+  },
+  "currentAmbassadors": {
+    "kicker": "OUR AMBASSADORS",
+    "title": "Meet a few of our ambassadors",
+    "intro": "Real creators already repping Bucked Up across Instagram, TikTok, and YouTube — a small sample of the community you'd be joining.",
+    "ambassadors": [
+      {
+        "slot": "ambassador-1",
+        "name": "Ashley Beito",
+        "followers": "593K Followers",
+        "bio": "Fitness coach, entrepreneur, and social media creator known for co-founding the online wellness platform DASH Fitness."
+      },
+      {
+        "slot": "ambassador-2",
+        "name": "Christian Elliot",
+        "followers": "200K Followers",
+        "bio": "Fitness influencer and athlete known for sharing training, lifestyle, and motivation content online."
+      },
+      {
+        "slot": "ambassador-3",
+        "name": "Ellen Nieman",
+        "followers": "150K Followers",
+        "bio": "Health coach and wellness educator focused on natural health, metabolic healing, and lifestyle-based medicine."
+      },
+      {
+        "slot": "ambassador-4",
+        "name": "Katy Johnson",
+        "followers": "2M Followers",
+        "bio": "Fitness model, entrepreneur, and wellness advocate known for her work in fitness and lifestyle content."
+      },
+      {
+        "slot": "ambassador-5",
+        "name": "Leii McCorkle",
+        "followers": "200K Followers",
+        "bio": "Fitness influencer and athlete known for sharing training, lifestyle, and motivation content online."
+      }
+    ]
+  },
+  "ladder": {
+    "kicker": "THE AMBASSADOR LADDER",
+    "title": "The ambassador ladder",
+    "rows": [
+      {
+        "level": "1★",
+        "commission": 10,
+        "requirement": "Finish LEARN lessons + 10 link clicks → your personal 20% code"
+      },
+      {
+        "level": "2★",
+        "commission": 15,
+        "requirement": "1 piece of UGC + 20 clicks + 1 non-personal order"
+      },
+      {
+        "level": "3★ to 5★",
+        "commission": 20,
+        "requirement": "Growing order targets (50 → 400), unlocking events, shoots, HQ visits, elite campaigns"
+      }
+    ],
+    "cta": "Climb the ladder — Apply Now",
+    "footnote": ""
+  },
+  "benefits": {
+    "kicker": "BENEFITS",
+    "title": "What you get",
+    "items": [
+      {
+        "slot": "benefit-icon-personal-code",
+        "label": "Get your own<br>personal discount<br>code"
+      },
+      {
+        "slot": "benefit-icon-commission",
+        "label": "Earn commission<br>that scales with<br>your level"
+      },
+      {
+        "slot": "benefit-icon-pricing",
+        "label": "Shop at exclusive<br>ambassador<br>pricing"
+      },
+      {
+        "slot": "benefit-icon-community",
+        "label": "Get access to<br>a private<br>community"
+      },
+      {
+        "slot": "benefit-icon-early-drops",
+        "label": "Enjoy early<br>access to new<br>drops"
+      },
+      {
+        "slot": "benefit-icon-challenges",
+        "label": "Join monthly<br>challenges and<br>content prompts"
+      },
+      {
+        "slot": "benefit-icon-education",
+        "label": "Get product<br>education and<br>talking points"
+      },
+      {
+        "slot": "benefit-icon-hq-visits",
+        "label": "Score HQ visits<br>and shoots at<br>higher levels"
+      }
+    ]
+  },
+  "whatBuckLooksAt": {
+    "kicker": "WHAT WE LOOK FOR",
+    "title": "What we look for in an Ambassador",
+    "blocks": [
+      {
+        "slot": "buck-signal-brand-fit",
+        "title": "Brand fit",
+        "body": "Do your values and content align with Bucked Up."
+      },
+      {
+        "slot": "buck-signal-content-quality",
+        "title": "Content quality",
+        "body": "Clarity, consistency, creativity."
+      },
+      {
+        "slot": "buck-signal-audience-fit",
+        "title": "Audience fit",
+        "body": "Relevance to fitness, energy, lifestyle, campus."
+      },
+      {
+        "slot": "buck-signal-authenticity",
+        "title": "Authenticity",
+        "body": "Real engagement, original posts."
+      },
+      {
+        "slot": "buck-signal-compliance",
+        "title": "Compliance readiness",
+        "body": "Honest claims plus disclosure."
+      },
+      {
+        "slot": "buck-signal-growth",
+        "title": "Growth potential",
+        "body": "Your niche plus willingness to level up."
+      }
+    ],
+    "trustText": ""
+  },
+  "buckFlow": {
+    "kicker": "APPLY NOW",
+    "title": "Start your Ambassador application",
+    "intro": "One short form, a few quick questions, and an instant read on your fit — no waiting around to hear back.",
+    "chat": {
+      "label": "APPLICATION",
+      "messages": [
+        {
+          "from": "buck",
+          "text": "First things first — what's your primary platform, and what does your content look like day to day?"
+        },
+        {
+          "from": "user",
+          "text": "Mostly Instagram and TikTok, daily gym content and coaching tips."
+        },
+        {
+          "from": "buck",
+          "text": "Love that. Quick one on consent, then you'll get an instant read on where you'd land."
+        }
+      ],
+      "hint": "This is a preview of the application. A human always confirms the final call."
+    }
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Do I need a lot of followers?",
+        "a": "No. Fit and engagement matter more than follower count."
+      },
+      {
+        "q": "What does the application look at?",
+        "a": "Your public profile and your answers, with your consent."
+      },
+      {
+        "q": "Will I get auto-rejected?",
+        "a": "No. The instant read just helps us move fast; humans decide. You can appeal or reapply."
+      },
+      {
+        "q": "How does commission work?",
+        "a": "The real level ladder (10/15/20%) plus the targets to move up."
+      },
+      {
+        "q": "What can I claim?",
+        "a": "Safe rules only. No disease or treatment claims."
+      },
+      {
+        "q": "What if I'm not accepted?",
+        "a": "A starter challenge plus a clear path to reapply."
+      }
+    ]
+  },
+  "complianceFooter": {
+    "kicker": "COMPLIANCE",
+    "title": "Keep it honest, keep it clear",
+    "rules": [
+      "Ambassadors must disclose the relationship clearly and conspicuously on every endorsement post, paid or organic.",
+      "Disclosure sits with the endorsement. Not in the bio, not at the end of the post, not behind \"more,\" not buried in hashtags.",
+      "Prescribed tag: #BuckedUp_Ambassador. #ambassador alone is insufficient.",
+      "No endorsing untried products. No disease or treatment claims.",
+      "No fake or AI-generated testimonials. Only real people, real @handles, real results."
+    ],
+    "dshea": "These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.",
+    "copyright": "© 2026 Bucked Up. All rights reserved."
+  },
+  "images": {
+    "benefits-image": {
+      "label": "Ambassador benefits — lifestyle",
+      "ratio": "21:9",
+      "src": "images/you-get.jpg"
+    },
+    "gallery-photo-1": {
+      "label": "Ambassador content — gym",
+      "ratio": "16:9",
+      "src": "images/gallery1.jpg"
+    },
+    "gallery-photo-2": {
+      "label": "Ambassador content — event",
+      "ratio": "1:1",
+      "src": "images/gallery3.jpg"
+    },
+    "gallery-photo-3": {
+      "label": "Ambassador content — product",
+      "ratio": "1:1",
+      "src": "images/gallery4.png"
+    },
+    "gallery-photo-4": {
+      "label": "Ambassador content — lifestyle",
+      "ratio": "1:1",
+      "src": "images/hero-g-2.jpg"
+    },
+    "gallery-photo-5": {
+      "label": "Ambassador content — campus",
+      "ratio": "1:1",
+      "src": "images/gallery6.png"
+    },
+    "gallery-photo-6": {
+      "label": "Ambassador content — HQ visit",
+      "ratio": "16:9",
+      "src": "images/gallery2.jpg"
+    },
+    "image-break-photo": {
+      "label": "Ambassador in action — hero banner",
+      "ratio": "21:9",
+      "src": ""
+    },
+    "ladder-image": {
+      "label": "Ambassador ladder photo",
+      "ratio": "3:4",
+      "src": "images/embassador-ladder-pic.jpg"
+    },
+    "ambassador-1": {
+      "label": "Ambassador photo — Ashley Beito",
+      "ratio": "4:5",
+      "src": "images/ambassador-1.jpg"
+    },
+    "ambassador-2": {
+      "label": "Ambassador photo — Christian Elliot",
+      "ratio": "4:5",
+      "src": "images/ambassador-2.jpg"
+    },
+    "ambassador-3": {
+      "label": "Ambassador photo — Ellen Nieman",
+      "ratio": "4:5",
+      "src": "images/ambassador-3.jpg"
+    },
+    "ambassador-4": {
+      "label": "Ambassador photo — Katy Johnson",
+      "ratio": "4:5",
+      "src": "images/ambassador-4.jpg"
+    },
+    "ambassador-5": {
+      "label": "Ambassador photo — Leii McCorkle",
+      "ratio": "4:5",
+      "src": "images/ambassador-5.jpg"
+    },
+    "benefit-icon-personal-code": {
+      "label": "Personal code icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "benefit-icon-commission": {
+      "label": "Commission icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "benefit-icon-pricing": {
+      "label": "Ambassador pricing icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "benefit-icon-community": {
+      "label": "Private community icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "benefit-icon-early-drops": {
+      "label": "Early drops icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "benefit-icon-challenges": {
+      "label": "Monthly challenges icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "benefit-icon-education": {
+      "label": "Product education icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "benefit-icon-hq-visits": {
+      "label": "HQ visits / shoots icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "buck-signal-brand-fit": {
+      "label": "Brand fit icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "buck-signal-content-quality": {
+      "label": "Content quality icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "buck-signal-audience-fit": {
+      "label": "Audience fit icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "buck-signal-authenticity": {
+      "label": "Authenticity icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "buck-signal-compliance": {
+      "label": "Compliance readiness icon",
+      "ratio": "1:1",
+      "src": ""
+    },
+    "buck-signal-growth": {
+      "label": "Growth potential icon",
+      "ratio": "1:1",
+      "src": ""
+    }
+  }
+}
